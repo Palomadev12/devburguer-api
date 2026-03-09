@@ -12,5 +12,5 @@ app.use('/product-file', fileRouteConfig);
 app.use('/category-file', fileRouteConfig);
 
 app.use(routes);
-c
+
 export default app;
